@@ -1,0 +1,277 @@
+.gpt3__reports {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.gpt3__reports-heading {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  margin-bottom: 2.5rem;
+}
+
+.gpt3__reports-heading h1 {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: 800;
+  font-size: 34px;
+  line-height: 45px;
+}
+
+.gpt3__reports-heading p {
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 30px;
+  color: var(--color-text);
+  margin-top: 1rem;
+  max-width: 52rem;
+}
+
+.gpt3__reports-body {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.gpt3__reports-state {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(4, 44, 84, 0.25);
+  border-radius: 16px;
+  padding: 2rem;
+}
+
+.gpt3__reports-stateTitle {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 28px;
+  color: #fff;
+}
+
+.gpt3__reports-stateHelp {
+  margin-top: 0.75rem;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  color: var(--color-text);
+  max-width: 42rem;
+}
+
+.gpt3__reports-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.gpt3__reports-card {
+  text-align: left;
+  background: rgba(4, 44, 84, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: transform 120ms ease, border-color 120ms ease;
+  color: inherit;
+}
+
+.gpt3__reports-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.gpt3__reports-cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.gpt3__reports-cardTitle {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  color: #fff;
+}
+
+.gpt3__reports-pill {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 18px;
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.15rem 0.75rem;
+  background: rgba(174, 103, 250, 0.25);
+  border: 1px solid rgba(174, 103, 250, 0.35);
+  white-space: nowrap;
+}
+
+.gpt3__reports-cardDesc {
+  margin-top: 0.75rem;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 24px;
+  color: var(--color-text);
+  min-height: 3rem;
+}
+
+.gpt3__reports-cardMeta {
+  margin-top: 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 18px;
+  color: rgba(129, 175, 221, 0.85);
+}
+
+.gpt3__reports-link {
+  color: #FF8A71;
+}
+
+.gpt3__reports-detail {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(3, 27, 52, 0.85);
+  border-radius: 16px;
+  padding: 1.75rem;
+}
+
+.gpt3__reports-detailHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.gpt3__reports-detailEyebrow {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(129, 175, 221, 0.9);
+}
+
+.gpt3__reports-detailHeader h2 {
+  margin-top: 0.25rem;
+  font-family: var(--font-family);
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 32px;
+  color: #fff;
+}
+
+.gpt3__reports-detailSub {
+  margin-top: 0.35rem;
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 22px;
+  color: rgba(129, 175, 221, 0.85);
+}
+
+.gpt3__reports-detailDesc {
+  margin-top: 1.25rem;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  color: var(--color-text);
+  max-width: 52rem;
+}
+
+.gpt3__reports-metrics {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.gpt3__reports-metric {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 1rem;
+  background: rgba(4, 44, 84, 0.25);
+}
+
+.gpt3__reports-metricLabel {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 18px;
+  color: rgba(129, 175, 221, 0.85);
+}
+
+.gpt3__reports-metricValue {
+  margin-top: 0.35rem;
+  font-family: var(--font-family);
+  font-weight: 800;
+  font-size: 22px;
+  line-height: 28px;
+  color: #fff;
+}
+
+.gpt3__reports-detailActions {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.gpt3__reports-primary,
+.gpt3__reports-secondary {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  border-radius: 10px;
+  padding: 0.65rem 1rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.gpt3__reports-primary {
+  background: var(--gradient-bar);
+  color: #fff;
+}
+
+.gpt3__reports-secondary {
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+@media screen and (max-width: 990px) {
+  .gpt3__reports-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gpt3__reports-metrics {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .gpt3__reports-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 550px) {
+  .gpt3__reports-heading h1 {
+    font-size: 28px;
+    line-height: 38px;
+  }
+}
+
